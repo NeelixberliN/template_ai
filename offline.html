@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - NeelixberliN Krisenhilfe</title>
+    
+    <!-- Critical CSS Inline -->
+    <style>
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+        html{scroll-behavior:smooth;font-size:16px}
+        body{
+            font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+            line-height:1.6;color:#2c3e50;
+            background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+            min-height:100vh;display:flex;align-items:center;justify-content:center;
+            padding:2rem;text-align:center;
+        }
+        .offline-container{
+            background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);
+            border-radius:20px;padding:3rem;max-width:600px;width:100%;
+            box-shadow:0 20px 60px rgba(0,0,0,0.2);
+        }
+        .crisis-icon{
+            width:80px;height:80px;margin:0 auto 2rem;
+            background:linear-gradient(135deg,#ff6b6b,#ee5a24);
+            border-radius:50%;display:flex;align-items:center;justify-content:center;
+            font-size:2.5rem;color:white;animation:pulse 2s infinite;
+        }
+        @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+        h1{font-size:2rem;margin-bottom:1rem;color:#2c3e50}
+        .offline-message{font-size:1.1rem;margin-bottom:2rem;color:#5a6c7d}
+        .crisis-resources{text-align:left;margin:2rem 0}
+        .crisis-item{
+            background:#f8f9ff;border-radius:12px;padding:1rem;margin:0.5rem 0;
+            border-left:4px solid #667eea;
+        }
+        .crisis-title{font-weight:700;color:#2c3e50;margin-bottom:0.5rem}
+        .crisis-phone{font-size:1.5rem;font-weight:800;color:#ee5a24;margin:0.5rem 0}
+        .btn{
+            display:inline-block;padding:12px 24px;margin:0.5rem;
+            background:linear-gradient(135deg,#667eea,#764ba2);
+            color:white;text-decoration:none;border-radius:8px;
+            font-weight:600;transition:transform 0.3s ease;
+        }
+        .btn:hover{transform:translateY(-2px)}
+        .btn-emergency{
+            background:linear-gradient(135deg,#ff6b6b,#ee5a24);
+            font-size:1.2rem;padding:16px 32px;
+        }
+        .techniques{margin:2rem 0}
+        .technique{
+            background:rgba(102,126,234,0.1);border-radius:12px;
+            padding:1.5rem;margin:1rem 0;text-align:left;
+        }
+        .technique h3{color:#667eea;margin-bottom:1rem}
+        .breathing-guide{
+            border:2px solid #667eea;border-radius:12px;padding:1rem;
+            background:linear-gradient(135deg,rgba(102,126,234,0.1),rgba(118,75,162,0.1));
+        }
+        .step{padding:0.5rem 0;font-weight:600}
+        .timer{font-size:2rem;color:#667eea;margin:1rem 0;font-weight:800}
+        @media(max-width:600px){
+            .offline-container{padding:2rem;margin:1rem}
+            h1{font-size:1.5rem}
+            .crisis-icon{width:60px;height:60px;font-size:2rem}
+        }
+    </style>
+</head>
+<body>
+    <div class="offline-container">
+        <div class="crisis-icon">🆘</div>
+        <h1>Du bist offline - Krisenhilfe verfügbar</h1>
+        <p class="offline-message">
+            Auch ohne Internetverbindung stehen dir wichtige Krisenhilfe-Ressourcen zur Verfügung.
+        </p>
+
+        <div class="crisis-resources">
+            <div class="crisis-item">
+                <div class="crisis-title">🚨 NOTFALL - Suizidgedanken</div>
+                <div class="crisis-phone">📞 0800 111 0 111</div>
+                <p>Telefonseelsorge - 24/7 kostenlos und anonym</p>
+            </div>
+
+            <div class="crisis-item">
+                <div class="crisis-title">💊 Suchtdruck & Entzug</div>
+                <div class="crisis-phone">📞 01805 313 031</div>
+                <p>Sucht & Drogen Hotline - Bundesweite Beratung</p>
+            </div>
+
+            <div class="crisis-item">
+                <div class="crisis-title">🏥 Medizinischer Notfall</div>
+                <div class="crisis-phone">📞 112</div>
+                <p>Rettungsdienst & Notarzt</p>
+            </div>
+
+            <div class="crisis-item">
+                <div class="crisis-title">👮 Akute Gefahr</div>
+                <div class="crisis-phone">📞 110</div>
+                <p>Polizei - Bei akuter Selbst- oder Fremdgefährdung</p>
+            </div>
+        </div>
+
+        <a href="tel:08001110111" class="btn btn-emergency">
+            📞 Sofort Telefonseelsorge anrufen
+        </a>
+
+        <div class="techniques">
+            <h2>Sofort-Techniken gegen Suchtdruck:</h2>
+            
+            <div class="technique">
+                <h3>🫁 5-4-3-2-1 Atemtechnik</h3>
+                <div class="breathing-guide">
+                    <div class="step">👀 5 Dinge, die du SIEHST</div>
+                    <div class="step">✋ 4 Dinge, die du BERÜHRST</div>
+                    <div class="step">👂 3 Dinge, die du HÖRST</div>
+                    <div class="step">👃 2 Dinge, die du RIECHST</div>
+                    <div class="step">👅 1 Ding, das du SCHMECKST</div>
+                </div>
+            </div>
+
+            <div class="technique">
+                <h3>❄️ Kälteschock-Methode</h3>
+                <p>Halte Eiswürfel in den Händen oder lasse kaltes Wasser über die Handgelenke laufen. 
+                Der Kälteschock unterbricht den Suchtdruck sofort.</p>
+            </div>
+
+            <div class="technique">
+                <h3>💪 Progressive Muskelentspannung</h3>
+                <p>Spanne alle Muskeln für 5 Sekunden stark an, dann entspanne sie völlig. 
+                Wiederhole dies 3-5 mal. Beginne mit den Händen, dann Arme, Schultern, Gesicht.</p>
+            </div>
+
+            <div class="technique">
+                <h3>🏃‍♂️ Sofort-Aktivierung</h3>
+                <p>Mache 10 Liegestütze, springe 30 Sekunden auf der Stelle oder verlasse 
+                sofort den aktuellen Ort. Bewegung durchbricht das Verlangen.</p>
+            </div>
+
+            <div class="technique">
+                <h3>📱 Ablenkungsstrategien</h3>
+                <p>• Rufe eine Vertrauensperson an<br>
+                • Höre laute Musik mit Kopfhörern<br>
+                • Schaue lustige Videos<br>
+                • Putze etwas gründlich<br>
+                • Schreibe deine Gefühle auf</p>
+            </div>
+        </div>
+
+        <div class="techniques">
+            <h2>Wichtige Erinnerungen:</h2>
+            <div class="technique">
+                <h3>✨ Du schaffst das!</h3>
+                <p>Jeder Moment, in dem du dem Suchtdruck widerstehst, macht dich stärker. 
+                Das Verlangen wird vorübergehen - es tut es immer.</p>
+            </div>
+            
+            <div class="technique">
+                <h3>🌅 Denke an morgen</h3>
+                <p>Wie wirst du dich morgen früh fühlen, wenn du heute stark bleibst? 
+                Du wirst stolz auf dich sein!</p>
+            </div>
+        </div>
+
+        <button onclick="location.reload()" class="btn">
+            🔄 Internetverbindung prüfen
+        </button>
+
+        <button onclick="goBack()" class="btn">
+            ← Zurück zur App
+        </button>
+    </div>
+
+    <script>
+        function goBack() {
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                window.location.href = '/';
+            }
+        }
+
+        // Breathing Timer für geführte Atemübung
+        function startBreathingExercise() {
+            const timerEl = document.createElement('div');
+            timerEl.className = 'timer';
+            timerEl.textContent = 'Bereit?';
+            
+            const breathingGuide = document.querySelector('.breathing-guide');
+            breathingGuide.appendChild(timerEl);
+            
+            let phase = 0;
+            const phases = [
+                { text: 'Einatmen...', duration: 4000 },
+                { text: 'Halten...', duration: 4000 },
+                { text: 'Ausatmen...', duration: 6000 },
+                { text: 'Pause...', duration: 2000 }
+            ];
+            
+            function nextPhase() {
+                if (phase < phases.length) {
+                    timerEl.textContent = phases[phase].text;
+                    setTimeout(nextPhase, phases[phase].duration);
+                    phase++;
+                } else {
+                    timerEl.textContent = 'Gut gemacht! 🎉';
+                    setTimeout(() => {
+                        timerEl.remove();
+                    }, 3000);
+                }
+            }
+            
+            setTimeout(nextPhase, 1000);
+        }
+
+        // Add breathing exercise trigger
+        document.querySelector('.breathing-guide').addEventListener('click', startBreathingExercise);
+
+        // Check online status
+        function updateOnlineStatus() {
+            if (navigator.onLine) {
+                const notice = document.createElement('div');
+                notice.style.cssText = `
+                    position: fixed; top: 20px; left: 50%; transform: translateX(-50%);
+                    background: #10b981; color: white; padding: 1rem 2rem;
+                    border-radius: 8px; font-weight: 600; z-index: 1000;
+                `;
+                notice.textContent = '✅ Internetverbindung wiederhergestellt!';
+                document.body.appendChild(notice);
+                
+                setTimeout(() => {
+                    notice.remove();
+                    window.location.href = '/';
+                }, 3000);
+            }
+        }
+
+        window.addEventListener('online', updateOnlineStatus);
+        window.addEventListener('offline', () => {
+            console.log('Offline mode - Crisis resources available');
+        });
+
+        // Service Worker registration check
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.ready.then(() => {
+                console.log('Service Worker active - Offline support enabled');
+            });
+        }
+    </script>
+</body>
+</html>
